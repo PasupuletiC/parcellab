@@ -1,0 +1,18 @@
+{
+  "ownershipConfirmed": true,
+  "copyrightHolder": "Pasupuleti Charan Kumar",
+  "copyrightYear": 2026,
+  "assessmentTermsReviewedAndCompatible": false,
+  "mitGrantApproved": true,
+  "reducedZoningScopeAcceptedForPublicRelease": true,
+  "publicationAuthorised": true,
+  "assessmentTermsUnavailableAcknowledged": true,
+  "geographicLimitationsAcceptedByCandidate": true,
+  "assessorWaiverClaimed": false,
+  "deploymentAuthorised": true,
+  "proposedGitHubOwner": "PasupuletiC",
+  "proposedRepository": "parcellab",
+  "preferredHosting": "Vercel",
+  "publicationWithUnverifiedAssessmentTermsExplicitlyApproved": true,
+  "knownRightsRestrictionIdentified": false
+}

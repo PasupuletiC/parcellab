@@ -1,0 +1,12 @@
+import type {Point} from '../geometry';
+import type {FeasibilityReport,ScenarioInput} from '../regulations/types';
+import type {Surface} from './topology';
+export type DesignSettings={targetGfa:number;floorHeight:number;aStoreys:number;bStoreys:number;scenarioCap:number;roadBuffer:number;plantingFraction:number};
+export const DEFAULT_DESIGN:DesignSettings={targetGfa:3000,floorHeight:3.2,aStoreys:3,bStoreys:5,scenarioCap:20,roadBuffer:3,plantingFraction:0.6};
+export type Floor={number:number;base:number;top:number;geometry:Surface;area:number};
+export type Alternative={id:'A'|'B';available:boolean;issues:string[];floors:Floor[];footprint:Surface;open:Surface;planting:Surface;gfa:number;operatingArea:number|null;externalOperatingArea:number|null;largestFloor:number;footprintArea:number;openArea:number;plantingArea:number;height:number|null;storeys:number;requestedHeight:number;requestedStoreys:number;front:number|null;side:number|null;rear:number|null;report:FeasibilityReport;envelope:Surface;targetMet:boolean};
+export type EnvelopeBand={base:number;top:number;geometry:Surface};
+export type SpatialReport={envelope:Surface;bands:EnvelopeBand[];envelopeMode:'stepped'|'conservative';exclusions:Surface;exclusionArea:number;components:number;issues:string[];alternatives:Alternative[];contextConflicts:string[];cap:number;siteArea:number};
+export type WorkspaceInput=ScenarioInput&{design?:DesignSettings};
+export type WorkspaceReport=FeasibilityReport&{spatial:SpatialReport;calculationMs:number};
+export type SpatialView='plan'|'envelope'|'A'|'B';
